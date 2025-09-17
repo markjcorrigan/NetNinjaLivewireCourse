@@ -14,8 +14,14 @@ class PageHeader extends Component
         $this->subtitle = $subtitle;
     }
 
+    public function updatedName($value)
+    {
+        $this->name = $value;
+    }
+
     public function render()
     {
         return view('livewire.page-header');
     }
 }
+

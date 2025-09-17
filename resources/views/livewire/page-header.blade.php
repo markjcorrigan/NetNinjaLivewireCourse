@@ -6,6 +6,7 @@
 
   <form wire:submit="$refresh">
     <span class="mr-2">Your Name:</span>
-    <input type="text" wire:model.live.debounce.500ms="name">
+      <input type="text" wire:model.live.debounce.500ms="name">
+
   </form>
 </header>

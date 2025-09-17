@@ -20,7 +20,8 @@
     
     <div class="field">
       <label >Book Rating:</label>
-      <input type="number" wire:model="rating">
+      <input type="number" wire:model="rating" min="1" max="10">
+
       @error('rating') 
         <div class="error">{{ $message }}</div>
       @enderror
